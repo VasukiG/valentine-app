@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+  }
+   
+  .valentine-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    position: relative;
+  }
+   
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    width: 380px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 2;
+  }
+   
+  .heading {
+    color: #e91e63;
+    margin-bottom: 5px;
+  }
+   
+  .names {
+    color: #ff4081;
+    margin-bottom: 15px;
+  }
+   
+  .main-message {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+   
+  .love-btn {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+   
+  .love-btn:hover {
+    background: #c2185b;
+    transform: scale(1.05);
+  }
+   
+  .love-note {
+    margin-top: 20px;
+    color: #e91e63;
+    font-weight: 600;
+    animation: fadeIn 1.2s ease-in-out;
+  }
+   
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+   
+  /* Floating hearts animation */
+  .floating-hearts span {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s infinite ease-in-out;
+  }
+   
+  .floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+  }
+  .floating-hearts span:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+  }
+  .floating-hearts span:nth-child(3) {
+    left: 60%;
+    animation-delay: 4s;
+  }
+  .floating-hearts span:nth-child(4) {
+    left: 80%;
+    animation-delay: 1s;
+  }
+   
+  @keyframes float {
+    0% { bottom: -10px; opacity: 0; }
+    50% { opacity: 1; }
+    100% { bottom: 100%; opacity: 0; }
+  }
